@@ -5,16 +5,14 @@ For maintainers preparing a new release:
 - [ ] Ensure all tests pass locally: `poetry run pytest tests/`
 - [ ] Verify CI passes on all Python versions
 - [ ] Update `CHANGELOG.md` with notable changes
-- [ ] Review and merge feature branch to `master`
-
-
-### Version Bump
 - [ ] Decide version type: `patch` (bug fixes), `minor` (new features), or `major` (breaking changes)
 - [ ] Bump version: `poetry version [patch|minor|major]`
 - [ ] Commit version change: `git add pyproject.toml && git commit -m "chore: bump version to $(poetry version -s)"`
+- [ ] Review and merge feature branch to `master`
+
 
 ### Tagging & Release
-- [ ] Create annotated tag: `git tag -a v$(poetry version -s) -m "Release v$(poetry version -s)"`
+- [ ] In master, create annotated tag: `git tag -a v$(poetry version -s) -m "Release v$(poetry version -s)"`
 - [ ] Push changes: `git push origin master`
 - [ ] Push tag: `git push origin v$(poetry version -s)` (or `git push --tags`)
 - [ ] Create GitHub Release at https://github.com/hilo-mpc/hilo-mpc/releases/new
