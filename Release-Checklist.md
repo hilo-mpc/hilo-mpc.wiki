@@ -3,7 +3,7 @@ For maintainers preparing a new release:
 ### Pre-Release
 - [ ] Update documentation if necessary
 - [ ] Ensure all tests pass locally: `poetry run pytest tests/`
-- [ ] Verify CI passes on all Python versions (3.9-3.12)
+- [ ] Verify CI passes on all Python versions
 - [ ] Update `CHANGELOG.md` with notable changes
 - [ ] Review and merge feature branch to `master`
 
