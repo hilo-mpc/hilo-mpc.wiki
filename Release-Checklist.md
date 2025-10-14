@@ -1,10 +1,12 @@
 For maintainers preparing a new release:
 
 ### Pre-Release
+- [ ] Update documentation if necessary
 - [ ] Ensure all tests pass locally: `poetry run pytest tests/`
 - [ ] Verify CI passes on all Python versions (3.9-3.12)
 - [ ] Update `CHANGELOG.md` with notable changes
 - [ ] Review and merge feature branch to `master`
+
 
 ### Version Bump
 - [ ] Decide version type: `patch` (bug fixes), `minor` (new features), or `major` (breaking changes)
